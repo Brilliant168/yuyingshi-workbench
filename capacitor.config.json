@@ -1,0 +1,8 @@
+{
+  "appId": "com.yuyingshi.workbench",
+  "appName": "四散来",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
